@@ -1,0 +1,14 @@
+﻿LocalizedKorabli에서 제공하는 미르 코라블리 한국어 로컬라이징 모드를 이용해 주셔서 감사합니다. 이 프로그램은 위 모드의 오프라인 설치 관리자입니다.
+
+포함된 내용:
+• 《Mir Korabley》 공개 테스트 클라이언트용 한국어 언어팩
+• 한국어 표시용 폰트 (WarWagon)
+• 영문 게임 로딩 로고
+• Unbound 프레임워크 기반 UI 최적화 모드
+
+프로그램 관련 의견이나 제안은 https://github.com/OpenKorabli/OpenL10nInstaller/issues 에 이슈를 등록해 주세요.
+언어팩 관련 의견이나 제안은 https://github.com/LocalizedKorabli/Korabli-I18n-KO-PT/issues 에 이슈를 등록해 주세요.
+
+"다음"을 클릭하면 설치가 시작됩니다.
+
+즐거운 게임 되세요~
