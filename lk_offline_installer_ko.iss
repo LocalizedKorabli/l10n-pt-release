@@ -1,4 +1,4 @@
-﻿#define MyAppInstallerName "LKKoreanL10nPack"
+#define MyAppInstallerName "LKKoreanL10nPack"
 #define MyAppNameDefault "LK Korean Localization Offline Pack"
 #define MyAppVersion "1.0.0"
 #define MyAppPublisher "LocalizedKorabli"
@@ -36,8 +36,8 @@ Source: "Shared\*"; DestDir: "{tmp}\mods"; Flags: ignoreversion recursesubdirs c
 
 [Languages]
 Name: "en"; MessagesFile: "compiler:Default.isl"; InfoBeforeFile: "assets\welcome_ko_en.txt"; LicenseFile: "assets\license_ko.txt";
-Name: "chs"; MessagesFile: "compiler:Languages\ChineseSimplified.isl"; InfoBeforeFile: "assets\welcome_ko_chs.txt"; LicenseFile: "assets\license_ko.txt";
-Name: "ko"; MessagesFile: "compiler:Languages\Korean.isl"; InfoBeforeFile: "assets\welcome_ko.txt"; LicenseFile: "assets\license_ko.txt";
+Name: "chs"; MessagesFile: "InstallerL10n\ChineseSimplified.isl"; InfoBeforeFile: "assets\welcome_ko_chs.txt"; LicenseFile: "assets\license_ko.txt";
+Name: "ko"; MessagesFile: "InstallerL10n\Korean.isl"; InfoBeforeFile: "assets\welcome_ko.txt"; LicenseFile: "assets\license_ko.txt";
 
 [CustomMessages]
 en.MyAppName=LK Korean Localization Offline Pack
