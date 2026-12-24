@@ -1,4 +1,4 @@
-Korabli-I18n-JA (澪刻·Mir Korabley 日本語化):
+Korabli-I18n-KO-PT (澪刻·Mir Korabley 한국어 PT):
 
 © 2025 LocalizedKorabli
 
