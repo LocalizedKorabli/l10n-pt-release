@@ -35,8 +35,8 @@ Source: "Shared\*"; DestDir: "{tmp}\mods"; Flags: ignoreversion recursesubdirs c
 
 [Languages]
 Name: "en"; MessagesFile: "compiler:Default.isl"; InfoBeforeFile: "assets\welcome_en.txt"; LicenseFile: "assets\license_en.txt";
-Name: "chs"; MessagesFile: "InstallerL10n\ChineseSimplified.isl"; InfoBeforeFile: "assets\welcome_en_chs.txt"; LicenseFile: "assets\license_en.txt";
-Name: "cht"; MessagesFile: "InstallerL10n\ChineseTraditional.isl"; InfoBeforeFile: "assets\welcome_en_cht.txt"; LicenseFile: "assets\license_en.txt";
+Name: "chs"; MessagesFile: "compiler:Languages\ChineseSimplified.isl"; InfoBeforeFile: "assets\welcome_en_chs.txt"; LicenseFile: "assets\license_en.txt";
+Name: "cht"; MessagesFile: "compiler:Languages\ChineseTraditional.isl"; InfoBeforeFile: "assets\welcome_en_cht.txt"; LicenseFile: "assets\license_en.txt";
 //Name: "russian"; MessagesFile: "compiler:Languages\Russian.isl"; InfoBeforeFile: "assets\welcome_ru.txt"; LicenseFile: "assets\license_ru.txt";
 
 [CustomMessages]
